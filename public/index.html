@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HandmadeKu - Produk Unik Buatan Tangan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        body { padding-top: 70px; background-color: #f8f9fa; }
+        .hero-section { background-image: url('https://images.pexels.com/photos/30019082/pexels-photo-30019082.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'); background-size: cover; color: white; padding: 6rem 1.5rem; text-align: center; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+        .hero-section h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: bold; text-shadow: 1px 1px 3px rgba(0,0,0,0.3); }
+        .hero-section p { font-size: clamp(1rem, 2.5vw, 1.25rem); margin-bottom: 2rem; max-width: 600px; text-shadow: 1px 1px 2px rgba(0,0,0,0.2); }
+        .product-card { transition: transform .2s ease-in-out, box-shadow .2s ease-in-out; border: 1px solid #e9ecef; border-radius: 0.5rem; overflow: hidden; background-color: #fff; }
+        .product-card:hover { transform: translateY(-8px); box-shadow: 0 .75rem 1.5rem rgba(0,0,0,.12)!important; }
+        .product-card .card-img-top { width: 100%; height: 230px; object-fit: cover; }
+        .section-title { margin-top: 3.5rem; margin-bottom: 2.5rem; font-weight: 700; text-align: center; }
+        .kategori-subtitle { font-weight: 600; font-size: 1.5rem; color: #495057; border-bottom: 3px solid #e89f71; padding-bottom: 10px; display: inline-block; }
+        .artisan-info img.artisan-avatar-sm { width: 28px; height: 28px; border-radius: 50%; margin-right: 8px; object-fit: cover; }
+        .artisan-info small a { color: #6c757d; text-decoration: none; font-weight:500; }
+        .artisan-info small a:hover { color: #e89f71; text-decoration: underline; }
+        .btn-custom { background-color: #e89f71; border-color: #e89f71; color: white; }
+        .btn-wishlist.active { background-color: #dc3545; border-color: #dc3545; color: white; }
+        .footer { background-color: #343a40; color: white; }
+    </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-brush-fill me-2"></i>HandmadeKu</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="artisan.html">Artisan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="wishlist.html"><i class="bi bi-heart"></i> <span class="d-none d-md-inline">Wishlist</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="profil.html"><i class="bi bi-person"></i> <span class="d-none d-md-inline">Profil</span></a></li>
+                    <li class="nav-item ms-lg-2"><a class="nav-link btn btn-outline-light btn-sm" href="admin.html"><i class="bi bi-tools me-1"></i> Panel Admin</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="container">
+            <h1>Temukan Keunikan Produk Buatan Tangan</h1>
+            <p>Setiap karya adalah cerita, setiap detail adalah cinta.</p>
+            <a href="#produk-berdasarkan-kategori" class="btn btn-custom btn-lg px-4 py-2">Lihat Koleksi</a>
+        </div>
+    </header>
+
+    <main class="container mt-4">
+        <section id="produk-berdasarkan-kategori" class="mb-5">
+            <h2 class="section-title">Galeri Produk</h2>
+            <div class="mb-5">
+                <h3 class="mb-4 kategori-subtitle"><i class="bi bi-gem text-primary me-2"></i>Perhiasan</h3>
+                <div id="perhiasan-gallery" class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4"><p class="text-muted">Memuat produk...</p></div>
+            </div>
+            <div class="mb-5">
+                <h3 class="mb-4 kategori-subtitle"><i class="bi bi-house-heart-fill text-success me-2"></i>Dekorasi Rumah</h3>
+                <div id="dekorasi-gallery" class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4"><p class="text-muted">Memuat produk...</p></div>
+            </div>
+            <div class="mb-5">
+                <h3 class="mb-4 kategori-subtitle"><i class="bi bi-handbag-fill text-info me-2"></i>Pakaian & Tas</h3>
+                <div id="pakaian-gallery" class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4"><p class="text-muted">Memuat produk...</p></div>
+            </div>
+            <div class="mb-5">
+                <h3 class="mb-4 kategori-subtitle"><i class="bi bi-palette-fill text-warning me-2"></i>Seni & Lukisan</h3>
+                <div id="seni-gallery" class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4"><p class="text-muted">Memuat produk...</p></div>
+            </div>
+        </section>
+        
+        <section class="mb-5 bg-light p-4 p-md-5 rounded shadow-sm">
+            <h2 class="section-title">Dari Tangan Para Seniman</h2>
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-3 mb-md-0 text-center"><img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?q=80&w=600&h=400&auto=format&fit=crop" alt="Seniman sedang bekerja" class="img-fluid rounded shadow" style="max-height: 350px; object-fit:cover;"></div>
+                <div class="col-md-6"><p class="lead">Kami menghubungkan Anda dengan pengrajin lokal berbakat yang menuangkan jiwa dan cerita dalam setiap karya mereka.</p><p>Temukan produk unik yang tidak hanya indah, tetapi juga mendukung kreativitas dan semangat para artisan Indonesia.</p><a href="artisan.html" class="btn btn-outline-custom px-4">Kenali Para Artisan <i class="bi bi-arrow-right-short"></i></a></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer mt-auto py-5 bg-dark text-light">
+        <div class="container text-center">
+            <a class="navbar-brand fw-bold fs-4 text-white" href="index.html"><i class="bi bi-brush-fill me-2"></i>HandmadeKu</a>
+            <p class="small text-muted mt-2 mb-4">Temukan Keunikan Produk Buatan Tangan Indonesia</p>
+            <div>
+                <h6 class="text-uppercase fw-bold mb-3">Ikuti Kami</h6>
+                <a href="#" class="text-decoration-none me-3 fs-4 link-light"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-decoration-none me-3 fs-4 link-light"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-decoration-none me-3 fs-4 link-light"><i class="bi bi-twitter-x"></i></a>
+                <a href="#" class="text-decoration-none fs-4 link-light"><i class="bi bi-pinterest"></i></a>
+            </div>
+            <hr class="my-4 border-secondary">
+            <div class="small text-muted">&copy; 2025 HandmadeKu. Dibuat dengan <i class="bi bi-heart-fill text-danger"></i> di Indonesia.</div>
+        </div>
+    </footer>
+
+    <script type="module">
+        // JANGAN LUPA GANTI DENGAN FIREBASE CONFIG ANDA
+        const firebaseConfig = {
+  apiKey: "AIzaSyAVEtiocq7eQ15ygqlWi3cPDl2WHsWSE2k",
+  authDomain: "web-ecommerce-38d6e.firebaseapp.com",
+  projectId: "web-ecommerce-38d6e",
+  storageBucket: "web-ecommerce-38d6e.firebasestorage.app",
+  messagingSenderId: "742618578293",
+  appId: "1:742618578293:web:ee3c4562bd30fbe539273c",
+  measurementId: "G-0T1QP1ZWSB"
+};
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+        import { getFirestore, collection, getDocs } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+        const app = initializeApp(firebaseConfig);
+        const db = getFirestore(app);
+
+        // --- LOGIKA WISHLIST ---
+        function getWishlist() {
+            return JSON.parse(localStorage.getItem('handmadeku_wishlist')) || [];
+        }
+
+        function saveWishlist(wishlist) {
+            localStorage.setItem('handmadeku_wishlist', JSON.stringify(wishlist));
+        }
+
+        function toggleWishlist(productId, buttonEl) {
+            let wishlist = getWishlist();
+            if (wishlist.includes(productId)) {
+                wishlist = wishlist.filter(id => id !== productId);
+                buttonEl.classList.remove('active');
+                buttonEl.innerHTML = '<i class="bi bi-heart me-1"></i> Wishlist';
+            } else {
+                wishlist.push(productId);
+                buttonEl.classList.add('active');
+                buttonEl.innerHTML = '<i class="bi bi-heart-fill me-1"></i> Di Wishlist';
+            }
+            saveWishlist(wishlist);
+        }
+        // --- AKHIR LOGIKA WISHLIST ---
+
+        async function loadAllProducts() {
+            try {
+                const artisansCollection = await getDocs(collection(db, "artisans"));
+                const artisansMap = new Map();
+                artisansCollection.forEach(doc => artisansMap.set(doc.id, doc.data()));
+
+                const productsCollection = await getDocs(collection(db, "products"));
+                const productsByCategory = { 'Perhiasan': [], 'Dekorasi Rumah': [], 'Pakaian & Tas': [], 'Seni & Lukisan': [] };
+                
+                const currentWishlist = getWishlist();
+
+                productsCollection.forEach(doc => {
+                    const product = doc.data();
+                    const productId = doc.id;
+                    const artisan = artisansMap.get(product.artisanId) || { name: 'N/A', photo: '' };
+                    
+                    const isInWishlist = currentWishlist.includes(productId);
+                    const wishlistButtonClass = isInWishlist ? 'active' : '';
+                    const wishlistButtonIcon = isInWishlist ? 'bi-heart-fill' : 'bi-heart';
+                    const wishlistButtonText = isInWishlist ? 'Di Wishlist' : 'Wishlist';
+
+                    const productCardHtml = `
+                    <div class="col d-flex align-items-stretch">
+                        <div class="card h-100 product-card shadow-sm">
+                            <a href="detail_produk.html?id=${productId}"><img src="${product.image}" class="card-img-top" alt="${product.name}"></a>
+                            <div class="card-body d-flex flex-column">
+                                <div>
+                                    <h5 class="card-title fs-6 mb-0"><a href="detail_produk.html?id=${productId}" class="text-decoration-none text-dark">${product.name}</a></h5>
+                                    <div class="artisan-info d-flex align-items-center my-2">
+                                        <img src="${artisan.photo}" alt="Avatar ${artisan.name}" class="artisan-avatar-sm">
+                                        <small class="text-muted">oleh <a href="artisan_detail.html?id=${product.artisanId}">${artisan.name}</a></small>
+                                    </div>
+                                    <p class="card-text fw-bold fs-5 text-primary mb-2">Rp ${product.price.toLocaleString('id-ID')}</p>
+                                </div>
+                                <div class="mt-auto">
+                                    <a href="bayar.html?id=${productId}" class="btn btn-custom btn-sm w-100 mb-1"><i class="bi bi-handbag-fill me-1"></i> Bayar</a>
+                                    <button class="btn btn-outline-danger btn-sm w-100 btn-wishlist ${wishlistButtonClass}" data-product-id="${productId}">
+                                        <i class="bi ${wishlistButtonIcon} me-1"></i> ${wishlistButtonText}
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>`;
+                    
+                    if (productsByCategory.hasOwnProperty(product.category)) {
+                        productsByCategory[product.category].push(productCardHtml);
+                    }
+                });
+
+                document.getElementById('perhiasan-gallery').innerHTML = productsByCategory['Perhiasan'].join('') || '<p class="text-muted">Belum ada produk.</p>';
+                document.getElementById('dekorasi-gallery').innerHTML = productsByCategory['Dekorasi Rumah'].join('') || '<p class="text-muted">Belum ada produk.</p>';
+                document.getElementById('pakaian-gallery').innerHTML = productsByCategory['Pakaian & Tas'].join('') || '<p class="text-muted">Belum ada produk.</p>';
+                document.getElementById('seni-gallery').innerHTML = productsByCategory['Seni & Lukisan'].join('') || '<p class="text-muted">Belum ada produk.</p>';
+
+                document.querySelectorAll('.btn-wishlist').forEach(button => {
+                    button.addEventListener('click', (e) => {
+                        const productId = e.currentTarget.dataset.productId;
+                        toggleWishlist(productId, e.currentTarget);
+                    });
+                });
+
+            } catch (error) {
+                console.error("Gagal memuat produk:", error);
+                const errorMessage = '<p class="text-danger">Gagal memuat produk. Periksa koneksi dan konfigurasi Firebase Anda.</p>';
+                document.getElementById('perhiasan-gallery').innerHTML = errorMessage;
+                document.getElementById('dekorasi-gallery').innerHTML = '';
+                document.getElementById('pakaian-gallery').innerHTML = '';
+                document.getElementById('seni-gallery').innerHTML = '';
+            }
+        }
+        loadAllProducts();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
